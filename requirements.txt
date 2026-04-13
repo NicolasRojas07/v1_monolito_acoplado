@@ -1,0 +1,2 @@
+# Requirements - Taller Monolito
+# Ambos proyectos funcionan con Python estándar (sin dependencias externas)
